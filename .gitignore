@@ -1,0 +1,27 @@
+# Build outputs
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# TypeScript / Vite generated files
+frontend/*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# IDE files
+.idea/
+.vscode/
+backend/.idea/
+frontend/.idea/
+*.iml
+
+# Local runtime configuration
+backend/src/main/resources/application-dev.yml
+backend/src/main/resources/application-local.yml
+backend/src/main/resources/application-*.local.yml
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
